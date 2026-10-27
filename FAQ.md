@@ -6,7 +6,7 @@
 
 **Can a regular user see my secrets?** No. They see `****`. The key is readable only by root/Administrators, and the CI permission tests try to read it, copy the database, plant files and use their own key; all of that fails.
 
-**Can Morrow tell me when an app crashes?** Yes: `morrow hook add` runs a command or calls a webhook (Slack, PagerDuty, your own endpoint) on `crash`, `exit` or `giveup`. See [[Run your first app](Run-your-first-app)](#2-run-your-first-app).
+**Can Morrow tell me when an app crashes?** Yes: `morrow hook add` runs a command or calls a webhook (Slack, PagerDuty, your own endpoint) on `crash`, `exit` or `giveup`. See [Run your first app](Run-your-first-app).
 
 **Can my CI/CD pipeline set secrets without being admin?** Yes, with the inbox (see [Let a pipeline set secrets it cannot read](Let-a-pipeline-set-secrets-it-cannot-read)). It can only set the variables you granted, in the format you chose, and cannot read any secret, including the ones it submitted.
 
