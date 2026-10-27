@@ -9,7 +9,7 @@ sudo morrow uninstall --purge --backup-key ~/morrow.key.bak   # also delete data
 | | `uninstall` | `uninstall --purge` |
 | --- | --- | --- |
 | Stop every running app and its log relay | yes | yes |
-| Remove the inbox hook (systemd unit / scheduled task), inbox folder, inbox keys and deployers group | yes | yes |
+| Remove the boot hook (`morrow startup`), the inbox hook, inbox folder, inbox keys and deployers group | yes | yes |
 | Delete the database, master key and logs | no: reinstall and `morrow init` resume with your apps and secrets | yes |
 | Delete the morrow binary | no: it prints the path to delete, or uninstall the MSI/package | no |
 

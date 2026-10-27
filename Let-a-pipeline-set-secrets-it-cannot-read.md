@@ -52,7 +52,7 @@ morrow inbox
 | Every value | no control characters or newlines, valid UTF-8, at most 4 KiB |
 | Every file | must be a plain file (no symlinks or hard links), at most 64 KiB, sealed for this install, unchanged, and not seen before (no replays) |
 
-> **Limit.** Apps on a system install run as root/Administrator. These checks stop the known ways an environment variable makes programs run other code, but Morrow cannot know what *your* app does with a value. If it treats a granted variable as a file path to load or a command to run, a malicious value could still run as root. Grant only data-like variables (tokens, passwords, URLs, flags) and use the strictest format that fits. Running each app as its own unprivileged user is planned and would remove this risk.
+> **Limit.** Apps on a system install run as root/Administrator. These checks stop the known ways an environment variable makes programs run other code, but Morrow cannot know what *your* app does with a value. If it treats a granted variable as a file path to load or a command to run, a malicious value could still run as root. Grant only data-like variables (tokens, passwords, URLs, flags) and use the strictest format that fits. Run apps that accept submitted variables with `--user` (see [Run your first app](Run-your-first-app)) so such a value runs as that unprivileged account, not as root.
 
 ---
 ← [Who can do what](Who-can-do-what) · [Keys, backups and recovery](Keys-backups-and-recovery) →
